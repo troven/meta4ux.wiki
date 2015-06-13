@@ -1,7 +1,7 @@
+Most applications need to create, read, update & delete (CRUD) data. Meta4 includes a CRUD view that provides the necessary plumbing to make wire-framing simple.
+
 CRUD View
 ---------
-
-Most applications need to create, read, update & delete (CRUD) data. Meta4 includes a CRUD view that provides the necessary plumbing to make wire-framing simple.
 
 A CRUD view introduces a number of new capabilities. The first, Nested Views, 
 
