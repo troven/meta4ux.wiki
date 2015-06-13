@@ -3,7 +3,7 @@ meta4ux makes it easy to create prototypes, MVPs or DevOps UIs.
 Home
 ----
 
-Every meta4 application starts with a Home view.
+Every meta4 application starts with a Home view. By convention, this is given the 'id' "views:home".
 
 This view manages navigation within the application.
 
