@@ -1,4 +1,4 @@
-Welcome to the meta4ux wiki!
+meta4ux makes it easy to create prototypes, MVPs or DevOps UIs.
 
 Home
 ----
@@ -17,5 +17,5 @@ This view manages navigation within the application.
 		}
 	}
 
-
+The 'Home' widget supports 'header', 'body' & 'footer' regions. Each region can contain it's own hierarchy of views.
 
