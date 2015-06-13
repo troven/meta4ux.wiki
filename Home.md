@@ -10,8 +10,8 @@ Meta4's meta-model defines and orchestrates your application models, views, busi
 
 meta4beta is based on Backbone & Marionette, because they provide a minimally opinated framework that is easy to understand, extend and scale.
 
-<a href="Start">Getting Started</a>
-<a href="Home">Home View</a>
-<a href="View">Basic Views</a>
-<a href="CRUD">Create, read, update & delete</a>
+* <a href="Start">Getting Started</a>
+* <a href="Home">Home View</a>
+* <a href="View">Basic Views</a>
+* <a href="CRUD">Create, read, update & delete</a>
 
