@@ -12,7 +12,13 @@ This view manages navigation within the application.
 		"widget": "Home",
 		"views": {
 			"header": {
+				"template": "Welcome to meta4"
+			},
+			"body": {
 				"template": "Hello World"
+			},
+			"footer": {
+				"template": "Powered by Meta4"
 			}
 		}
 	}
