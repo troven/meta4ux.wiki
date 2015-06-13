@@ -23,7 +23,7 @@ This view manages navigation within the application.
 		}
 	}
 
-The 'Home' widget deserves it's own page, here it's simply used to automatically render 'header', 'body' & 'footer' views. These views are automatically rendered.
+The 'Home' widget deserves it's own page, here it's simply used to automatically render 'header', 'body' & 'footer' views.
 
 
  
