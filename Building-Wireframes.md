@@ -23,5 +23,8 @@ This view manages navigation within the application.
 		}
 	}
 
-The 'Home' widget supports 'header', 'body' & 'footer' regions. Each region can contain it's own hierarchy of views.
+The 'Home' widget deserves it's own page, here it's simply used to automatically render 'header', 'body' & 'footer' views. These views are automatically rendered.
+
+
+ 
 
