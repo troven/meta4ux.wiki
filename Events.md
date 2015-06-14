@@ -9,8 +9,6 @@ Meta4 UX is based on Backbone & Marionette, so all of those events are available
 User Actions
 ------------
 
-Many Widgets fire their own events too. The two of most interest to the application are 'action' and 'navigate'.
-
 User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
 Business logic can be attached to events to provide your apps functionality and power your user experience.
 
