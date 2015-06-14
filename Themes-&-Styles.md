@@ -23,6 +23,6 @@ Backbone Support
 
 Those familiar with Backbone views will understand what the "tagName" and "className" attributes represent. Widgets define their preferred tagName and className.
 
-For the uninitiated, the "tagName" (often a &lt;div&gt;) is used as the root element of the widget's HTML. The "className" defines the CSS class(es) that will applied to that element.
+For the uninitiated, the "tagName" (often a &lt;div&gt;) is used as the root element of the widget's HTML. The "className" defines the CSS class(es) that will applied to that element. The actual dynamic part of a view will be rendered inside that root element.
 
 In most cases, it probably wise to leave them alone.
