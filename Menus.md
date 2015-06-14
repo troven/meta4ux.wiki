@@ -1,7 +1,5 @@
 Almost application requires some structured navigation. These are captured by the MenuButton and MenuList widgets.
 
-
-
     {
         "id": "views:btn_test",
         "widget": "MenuButton",
@@ -11,7 +9,7 @@ Almost application requires some structured navigation. These are captured by th
         ]
     }
 
-Both of these widgets fire "select", "action" and "navigate" events whenever an option is chosen. They do not invoke the actual navigation process directly.
+Both of these widgets fire "select", "action" and "navigate" events whenever an option is chosen. They **do not** invoke the actual navigation process directly.
 
 Instead, navigation-aware widgets like <a href="Home">Home</a> and <a href="Regions">Regions</a> listen to their sub-views for those events and invoke the corresponding view.
 
