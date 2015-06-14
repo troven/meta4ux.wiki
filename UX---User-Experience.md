@@ -20,6 +20,9 @@ At it's simplest, a view displays some HTML. Usually, by rendering an HTML templ
 
 meta4 widgets act upon these view definitions to create a responsive, interactive user interface. 
 
+When the meta4 begins, the <a href="Home-View">Home View</a> is rendered first. It's the responsibility of the Home View to take the management of the user's experience.
+
+
 <a href="Models">Models & Collections</a>
 --------------------
 
@@ -54,5 +57,4 @@ To improve performance, view definitions, templates and scripts are pre-compiled
 Next, any data models that need to be "prefetch"ed are downloaded. Now, the application is ready for use. Typically, all of this takes place within a few seconds. 
 
 Finally, the 'home' view is rendered. This initial view is the entry point for your user experience.
-
 
