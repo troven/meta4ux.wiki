@@ -4,8 +4,8 @@ Whilst inevitably some opinions and conventions are baked-in, our goal is to min
 
 Packages
 --------
-**meta4ux** is the client-side engine that renders the app's User Experience
-**meta4node** is the NodeJS engine that powers a light-weight web-based API  
+**meta4ux** is the client-side engine that renders the app's User Experience.
+**meta4node** is the NodeJS engine that powers a light-weight web-based API.
 **meta4beta** combines the client & server with examples & demonstrations.
 
 To get started, download <https://github.com/troven/meta4beta>meta4beta</a> and follow the simple instructions.
