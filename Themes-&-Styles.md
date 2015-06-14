@@ -21,7 +21,8 @@ In this way, you can over-ride the global Bootstrap CSS styles for each section 
 Backbone Support
 ----------------
 
-Those familiar with Backbone views will understand what the "tagName" and "className" attributes represent. Widgets always define the preferred tagName and className. In most cases, it probably wise to leave them alone.
+Those familiar with Backbone views will understand what the "tagName" and "className" attributes represent. Widgets define their preferred tagName and className.
 
 For the uninitiated, the "tagName" (often a <div/>) is used as the root element of the widget's HTML. The "className" defines the CSS class(es) that will applied to that element.
 
+In most cases, it probably wise to leave them alone.
