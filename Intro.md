@@ -22,16 +22,17 @@ It is definitely possible to build a useful CRUD-based business application with
 <a href="Views">Views & Templates</a>
 ------------------
 
-A view is defined by a simple JSON object. At it's simplest, a view displays some HTML. Usually, by rendering an HTML template. 
+At it's simplest, a view displays some HTML. Usually, by rendering an HTML template. A view is defined by a simple JSON object. 
 
-meta4 is packaged with widgets that turn your JSON-based view definitions into a responsive, interactive application. 
+meta4 widgets act upon these view definitions to create a responsive, interactive user interface. 
 
 <a href="Models">Models & Collections</a>
 --------------------
 
-Models define your data schema, the fields & validation plus any other properties needed for the underlying storage.
+Models are usually gathered into Collections. They represent the entities, or data records of your problem domain. Models may be used without any formal schema.
 
-Models are usually gathered into Collections.
+A Model definition describes the data schema, fields, validation rules and any properties needed to configure the underlying storage engine.
+
 
 <a href="Events">Events & Scripts</a>
 ----------------
@@ -59,4 +60,3 @@ Once the UX definition is loaded, meta4 then downloads any plugins needed by the
 Next, any data models that need to be "prefetch"ed are downloaded. Now, the application is ready for use. Typically, all of this takes place within a few seconds. 
 
 Finally, the 'home' view is rendered. This initial view is the entry point for your user experience.
-
