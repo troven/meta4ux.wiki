@@ -8,20 +8,12 @@ On top of that, each Widget will emit it's own specific events.
 
 In most cases, the useful events are called "action" and "navigate".
 
-
-User Actions
-------------
-
-User actions trigger events, the 'action' and 'navigate' events are common. In most widgets, clicking on something - an icon, button or link - will trigger a corresponding 'action' event.
-
-Business logic can be attached to any events, actions or navigates. This makes it simply to enrich your apps' functionality and empower a compelling and powerful user experience.
-
-It's worth noting that actions trigger two events - the second event is the action's 'id' prefixed by "action:" - this way, it's easy to pick out user actions and they don't conflict with other internal events.
-
 Widget Logic
 ------------
 
-When the user interacts with your application, you want to perform some custom processing - execute a script. These intentions are carried by the 'action' events.
+A Widget enables interaction by triggering events at useful times.
+
+When the user interacts with your application, you want to perform some custom processing, perform a calculation, make a decision, etc. You want to execute a script in response to some event.
 
 Events are mapped to named scripts using the "when" JSON object.
 
@@ -29,11 +21,24 @@ Furthermore, some Widgets respond directly to 'navigate' and 'action' events.
 
 The <a href="Home">Home</a>, <a href="Regions">Regions</a> and <a href="CRUD">CRUD</a> components can process 'navigate' events. Other Widgets such as <a href="Menus">Menus</a> fire  'navigate' events.
 
+User intentions are carried by 'action' events, perhaps from clicking / selecting some (part of a) view.
+
+It's the responsibility of the widget to ensure that useful actions are fired in response to meaningful user operations.
+ 
+User Actions
+------------
+
+So a user's action triggers an events. In most widgets, clicking on something - an icon, button or link - will trigger a corresponding 'action' or 'navigate' event. 
+
+Business logic can be attached to any events, internal, user actions or navigations. This makes it nearly trivial to enrich your apps' functionality and empower a compelling and powerful user experience.
+
+It's worth noting that actions trigger two events - the second event is the action's 'id' prefixed by "action:". In this form, it's easy to act upon user actions and they don't conflict with other internal events.
+
 
 Custom Logic
 ------------
 
-By combining and configuring Widgets your app can progress a long way before you any custom logic.
+By combining and configuring Widgets your app can progress a long way before you any custom logic. 
 
 Inevitably, you'll need to inject your opinions and business rules into the application. 
 
