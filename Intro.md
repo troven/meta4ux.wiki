@@ -17,7 +17,7 @@ Once you've achieved your market fit / minimal valuable product (MVP) - your tec
 
 When you do, we want your investment in business logic to be easily ported.
 
-But, right now ... it's all about time to value. 
+But, right now ... it's all about <a href="time to value">time to value</a>. 
 
 
 Executable Wireframes
