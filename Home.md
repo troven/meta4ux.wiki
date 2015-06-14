@@ -4,7 +4,7 @@ meta4 helps you to experiment, test hypotheses and iterate towards product/marke
 
 You describe what you want to achieve, and let meta4 worry about the 'how'.
 
-In essence, meta4 employs declarative approach to constructing software preferring JSON over code. 
+In essence, meta4 embodies a declarative approach to constructing software preferring JSON over code. 
 
 You can find out more by reading:
 
