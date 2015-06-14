@@ -2,8 +2,8 @@ Both Views and Models emit and consume events.
 
 Meta4 UX is based on Backbone & Marionette, so all of those events are available.
 
-	<b>Views:</b> render, show, initialize, destroy
-	<b>Models:</b> change, sync, add, delete, invalid
+	Views : render, show, initialize, destroy
+	Models: change, sync, add, delete, invalid
 
 
 User Actions
