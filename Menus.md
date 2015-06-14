@@ -1,4 +1,4 @@
-Almost application requires some structured navigation. These are captured by the MenuButton and MenuList widgets.
+Almost application requires some structured navigation. These are captured by the MenuButton and MenuList widgets. It should be no surprise, that Menu widgets are specialised Collection widgets.
 
     {
         "id": "views:btn_test",
@@ -12,7 +12,11 @@ Almost application requires some structured navigation. These are captured by th
 Menu Models
 -----------
 
-The list of items rendered by the Menu widgets are declared in a "collection". In this example, we have inlined the definitions. In production, you may wish to define a Model and use it by referencing the string name of your menu model.
+In this example, we have inlined the definitions. The list of items rendered by the Menu widgets are declared in a "collection" array. 
+
+In production, you may wish to define a Model and use it by referencing the string name of your menu model.
+
+        "collection": "menu_main"
 
 Menu Events
 -----------
