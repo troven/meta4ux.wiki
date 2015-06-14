@@ -2,12 +2,14 @@ Both Views and Models emit and consume events.
 
 Meta4 UX is based on Backbone & Marionette, so all of those events are available.
 
-	<b>Views:</b> render, show, invalid, valid
-	<b>Models:</b> change, sync, add, delete
+	<b>Views:</b> render, show, initialize, destroy
+	<b>Models:</b> change, sync, add, delete, invalid
 
 
 User Actions
 ------------
+
+Many Widgets fire their own events too. The two of most interest to the application are 'action' and 'navigate'.
 
 User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
 Business logic can be attached to events to provide your apps functionality and power your user experience.
@@ -17,6 +19,8 @@ Certain Widgets fire 'action' events, in fact most of them will if you ask them 
 
 Business Logic
 --------------
+
+Some Widgets may respond directly to 'navigate' and 'action' events, but often you'll want to attach your own business logic.
 
 When the user interacts with your application, you'll want to perform some custom processing. 
 
