@@ -12,68 +12,71 @@ In most cases, the useful events are called "action" and "navigate".
 User Actions
 ------------
 
-User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
-Business logic can be attached to events to provide your apps functionality and power your user experience.
+User actions trigger events, the 'action' and 'navigate' events are common. In most widgets, clicking on something - an icon, button or link - will trigger a corresponding 'action' event.
 
-Most widgets should be able to fire 'action' events, if you ask them nicely.
+Business logic can be attached to any events, actions or navigates. This makes it simply to enrich your apps' functionality and empower a compelling and powerful user experience.
 
-User actions trigger an event named after themselves, prefixed by "action:" so that they don't conflict with internal events.
+It's worth noting that actions trigger two events - the second event is the action's 'id' prefixed by "action:" - this way, it's easy to pick out user actions and they don't conflict with other internal events.
 
 Widget Logic
 ------------
-
-Some Widgets may respond directly to 'navigate' and 'action' events. 
-
-The <a href="Home">Home</a>, <a href="Regions">Regions</a> and <a href="CRUD">CRUD</a> components can process 'navigate' events. Other Widgets such as <a href="Menus">Menus</a> fire  'navigate' events.
 
 When the user interacts with your application, you want to perform some custom processing - execute a script. These intentions are carried by the 'action' events.
 
 Events are mapped to named scripts using the "when" JSON object.
 
+Furthermore, some Widgets respond directly to 'navigate' and 'action' events.
+
+The <a href="Home">Home</a>, <a href="Regions">Regions</a> and <a href="CRUD">CRUD</a> components can process 'navigate' events. Other Widgets such as <a href="Menus">Menus</a> fire  'navigate' events.
+
+
 Custom Logic
 ------------
 
-By carefully combining and configuring Widgets you can progres a long way before you need custom logic.
+By combining and configuring Widgets your app can progress a long way before you any custom logic.
 
-The "when" syntax is straightforward, it maps an interval event name to a named script:
+Inevitably, you'll need to inject your opinions and business rules into the application. 
+
+For this, meta4 allows you to map events to scripts - the basic concept is "event happens" then "do something useful"
+
+The "when" syntax is a JSON object that maps a widget's local event to the application's global script library:
  
 	{
 		"id": "views:test",
 		"template": "<div data-action='hello'>Hello</div>",
 		"widget": "Template",
 		"when": {
-			"action:hello": "scripts:hello.js"
+			"action:hello": "scripts:debug.js"
 		}
 	}
 
-When 'hello' action event is fired, the associated script is executed within the context (as 'this') of the source component.
+We'll render a simple template, the [data-action] is triggered on a click, therefore 'hello' action event is fired, then ultimately, meta4 will catch the event, lookup then execute the 'debug.js' script.
 
-Inevitably, for a non-trivial application, you'll want to attach your own business logic. 
+Model collections also support the "when" syntax, which is useful for computing properties when their dependent values change, when it's stale, or refreshed from the server, etc.
 
-Your scripts have full access to the underlying state and behaviour of your components. 
+Your scripts have full access to the underlying state and behaviour of your components. When executed, the script runs in the context (this) of the source component. In most cases, that will be the view/model instance that triggered it.
 
-The source of the event will be provided in the 'it' attribute. As usual, 'arguments' provides a list of all the parameters.
+The source of the event will be provided in the 'it' attribute. As usual in Javascript, the 'arguments' property provides an array-like list of all the parameters passed by to the trigger.
 
-	# hello.js
-	console.log("Hello World: %o %o %o", this, it, arguments)
+	# debug.js
+	console.debug("[meta4event] view: %o action: %o args: %o", this, it, arguments)
 
-Of course, carefully written scripts can be re-used in many situations within your application - even when triggered by different events.
+Of course, carefully written scripts can be re-used in many situations within your application - even when triggered by different events, in different circumstances.
 
 Standard Events
 ---------------
 
-Both Models and Views are capable of emitting events, and they frequently do.
+Both Models and Views are capable of emitting events, and they frequently do so.
 
-	Views : render, before:render, show, initialize, destroy
-	Models: change, sync, add, delete, invalid
+	** Views **: initialize, before:render, render, show, destroy
+	** Models **: initialize, change, sync, add, delete, invalid, destroy
 
-By binding to events using the "when" syntax, your app can take the appropriate course of action.
+By binding to events using the "when" syntax, your app can take an appropriate course of action.
 
 A special "all" event is available for debugging, you can easily watch all events for a components by including the following snippet:
 
 	"when": {
-		"all": "console('debug %o %o %o', this, it, arguments)"
+		"all": "console.debug('%o %s %o', this, it, arguments)"
 	}
 
-Yes, you can also include raw Javascript as the script, but it's rarely a good idea for anything more a one or two liner.
-
+Yes, you can also include raw Javascript as the script, but it's rarely a good idea for anything more a one or two liner. Better to catalog all of your scripts inside a meaningful folder structure, the same as your models & views, then simply refer to them by their 'id'.
