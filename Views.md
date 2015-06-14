@@ -99,9 +99,10 @@ For small, self contained nested views, you can embed the view definitions insid
 Working with Views
 ------------------
 
-Definitions in one part of the app can be re-used in another. At runtime the view's "id" is what governs it's identity and therefore, the lookup process - not the actual file name.
+A view 'id' should be unique within the application and may be alphanumeric with basic punctation - but definitely <i>no spaces, no @ symbols, and moustaches }{</i>.
 
-An 'id' should be unique within the application and may be alphanumeric with basic punctation - but definitely <i>no spaces, no @ symbols, and moustaches }{</i>.
+By convention, all of our views are prefixed with 'views:'. It's not strictly necessary, but namespaces may place a bigger role in future versions of meta4.
 
-It's good practice to define each view in it's own JSON file, with an 'id' that matches it's path within your project - for example: views:my_tabs would be stored in ./views/my_tabs.json
+A views 'id's makes it easy to re-use definitions from one part of the app to be re-used in another. However, it's good practice to define each major view in it's own JSON file.
 
+At runtime the view's "id" is what governs it's identity - not the actual file name. That said, it makes for saner maintenance when matches it matches the path within your project's source folder - for example: views:demo/my_tabs would be stored in ./src/views/demo/my_tabs.json
