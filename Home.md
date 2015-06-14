@@ -1,8 +1,30 @@
-meta4 is a front-end framework for quickly prototyping web & mobile applications.
+meta4ux makes it easy to create prototypes, MVPs or DevOps UIs.
 
-meta4ux uses Backbone & Marionette to manage the application components - Views, Models & Events. 
+Home
+----
 
-* <a href="Start">Getting Started</a>
-* <a href="Views">Basic Views</a>
-* <a href="CRUD">Create, read, update & delete</a>
+Every meta4 application starts with a Home view. By convention, this is given the 'id' of "views:home".
+
+This view manages navigation within the application.
+
+	{
+		"id": "views:home",
+		"widget": "Home",
+		"views": {
+			"header": {
+				"template": "Welcome to meta4"
+			},
+			"body": {
+				"template": "Hello World"
+			},
+			"footer": {
+				"template": "Powered by Meta4"
+			}
+		}
+	}
+
+The 'Home' widget deserves it's own page, here it's simply used to automatically render 'header', 'body' & 'footer' views.
+
+
+ 
 

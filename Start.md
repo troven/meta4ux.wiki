@@ -1,29 +1,14 @@
 meta4ux makes it easy to create prototypes, MVPs or DevOps UIs.
 
-Home
-----
+It's employs a declarative approach to defining & binding Models, Views and business logic together.
 
-Every meta4 application starts with a Home view. By convention, this is given the 'id' of "views:home".
+At it's simplest, a View renders some HTML.
 
-This view manages navigation within the application.
+Models define your data, it's fields & validation. Models are usually gathered into Collections.
+Both Views and Models emit and consume events. These events drive the interaction between the components.
 
-	{
-		"id": "views:home",
-		"widget": "Home",
-		"views": {
-			"header": {
-				"template": "Welcome to meta4"
-			},
-			"body": {
-				"template": "Hello World"
-			},
-			"footer": {
-				"template": "Powered by Meta4"
-			}
-		}
-	}
-
-The 'Home' widget deserves it's own page, here it's simply used to automatically render 'header', 'body' & 'footer' views.
+User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
+Business logic can be attached to events to provide your apps functionality and power your user experience.
 
 
  
