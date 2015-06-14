@@ -17,7 +17,7 @@ Defining a User Experience
 
 In meta4, JSON is king. To define a working application, we need nothing more than a few JSON files.
 
-It possible to build a useful CRUD-based business application with nothing more than a handful of JSON files. Throw in a few custom scripts, call out to a few micro-services - and you have a richly functional application with very little code.
+It is definitely possible to build a useful CRUD-based business application with nothing more than a handful of JSON files. Throw in a few custom scripts, call out to a few micro-services - and you have a richly functional application with very little code.
 
 Let's get started with the User Experience. 
 
