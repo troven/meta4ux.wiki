@@ -18,7 +18,8 @@ The Home widget is a navigation view, so it expects to have a nested "views" def
 				"template": "Welcome to meta4"
 			},
 			"body": {
-				"template": "Hello World"
+				"css": "jumbotron",
+				"template": "<h1>Hello World</h1>"
 			},
 			"footer": {
 				"template": "Powered by Meta4"
