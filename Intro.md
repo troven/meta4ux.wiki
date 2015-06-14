@@ -20,14 +20,20 @@ When you do, we want your investment in business logic to be easily ported.
 But, right now ... it's all about time to value. 
 
 
-Wireframes
-----------
+Executable Wireframes
+---------------------
 
-We label our applications as 'wireframes' because they are amazingly helpful and easy to create at early stages of a new project. 
+We label our applications as 'wireframes' because they are amazingly helpful tools to communicate between stakeholders & demonstrate progress during the formative stages of a new project. 
 
-We hope perhaps, that team with capable technical teams will still find them useful to try out ideas before committing to weeks or months of development.   
+With meta4, you can have something substantial working after only a hour or two of tinkering. 
 
-You can have something to work with with only a hour or two of tinkering. From there, your wireframes can evolve rapidly taking shape with each use case, user journey and stakeholder requirement.
+From there, your wireframes can evolve rapidly taking shape with each use case, user journey and stakeholder requirement.
+
+You can find out more by reading <a href="UX---User-Experience">User Experience</a>. 
+
+
+To MVP and Beyond
+-----------------
 
 Your wireframes will quickly grow into a useable prototype, all the while your "source" is simply a set of JSON files that can be easily read and understand by business analysts, power users, UX designers, and other knowledge worker in your team.
 
@@ -36,8 +42,6 @@ We quickly realised that we could inject behaviour at runtime, and create execut
 However, unlike traditional wireframes meta4 apps can create standalone, usable and valuable tools or even products in themselves.
 
 As a bonus, we wanted to be able to store our JSON (and therefore our application) in a database, index it with a search engine, and (re)generate it in batch or interactively - perhaps by interrogating the schema of a legacy SQL database.
-
-Let's get move on to creating your first <a href="UX---User-Experience">User Experience</a>. 
 
 Related Packages
 ----------------
