@@ -73,8 +73,8 @@ Standard Events
 
 Both Models and Views are capable of emitting events, and they frequently do so.
 
-	** Views **: initialize, before:render, render, show, destroy
-	** Models **: initialize, change, sync, add, delete, invalid, destroy
+	*** Views ***: initialize, before:render, render, show, valid, invalid, destroy
+	*** Models ***: initialize, change, sync, add, delete, valid, invalid, destroy
 
 By binding to events using the "when" syntax, your app can take an appropriate course of action.
 
