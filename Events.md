@@ -26,8 +26,6 @@ When the user interacts with your application, you'll want to perform some custo
 
 Events are mapped to named scripts - basically, simple javascript files. 
 
-When an event is fired, the associated script is executed in the context of the source component.
-
 
 An Example
 ----------
@@ -42,12 +40,14 @@ An Example
 	}
 
 
+When an event is fired, the associated script is executed in the context (as 'this') of the source component.
+
 In this way, your scripts have full access to the underlying state and behaviour of your components. 
 
-The source of the event will be provided in the 'it' attribute.
+The source of the event will be provided in the 'it' attribute. As usual, 'arguments' provides a list of all the parameters.
 
 	# hello.js
-	console.log("Hello World: %o %o", this, it)
+	console.log("Hello World: %o %o %o", this, it, arguments)
 
 Of course, carefully written scripts can be re-used in many situations within your application - even when triggered by different events.
 
