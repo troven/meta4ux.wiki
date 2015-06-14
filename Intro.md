@@ -4,6 +4,9 @@ meta4 helps you to experiment, test hypotheses and iterate towards product/marke
 
 meta4 employs a declarative approach to constructing interactive software. You describe what you want to achieve, and let meta4 worry about the 'how'.
 
+You can find out more by reading <a href="UX---User-Experience">User Experience</a>. 
+
+
 Why does meta4 exist?
 ---------------------
 
@@ -28,8 +31,6 @@ We label our applications as 'wireframes' because they are amazingly helpful too
 With meta4, you can have something substantial working after only a hour or two of tinkering. 
 
 From there, your wireframes can evolve rapidly taking shape with each use case, user journey and stakeholder requirement.
-
-You can find out more by reading <a href="UX---User-Experience">User Experience</a>. 
 
 
 To MVP and Beyond
