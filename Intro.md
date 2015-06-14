@@ -4,16 +4,7 @@ meta4 helps you to experiment, test hypotheses and iterate towards product/marke
 
 meta4 employs a declarative approach to constructing interactive software. You describe what you want to achieve, and let meta4 worry about the 'how'.
 
-Wireframes
-----------
-
-We call our applications 'wireframes' because they are amazingly helpful at early stages of a new project. However, unlike wireframes they, in fact, usable and valuable products in themselves.
-
-You can have something to work with with only a hour or two of tinkering. From there, your wireframes can evolve rapidly taking shape with each use case, user journey and stakeholder requirement.
-
-Your wireframes will quickly grow into a useable prototype, all the while your "source" is simply a set of JSON files that can be easily read and understand by business analysts, power users, UX designers, and other knowledge worker in your team.
-
-We quickly realised that we could inject behaviour at runtime, and create executable wireframes. With a little styling, we found we could build sophisticated applications just using our JSON syntax - with very little coding.
+Our goal is to augment traditional development, in practice meta4 apps organically grow into full blown software applications.
 
 Why does meta4 exist?
 ---------------------
@@ -28,7 +19,22 @@ Once you've achieved your market fit / minimal valuable product (MVP) - your tec
 
 When you do, we want your investment in business logic to be easily ported.
 
-Let's get started with the <a href="UX---User-Experience">User Experience</a>. 
+Wireframes
+----------
+
+We label our applications as 'wireframes' because they are amazingly helpful and easy to create at early stages of a new project. 
+
+We hope perhaps, that team with capable technical teams will still find them useful to try out ideas before committing to weeks or months of development.   
+
+You can have something to work with with only a hour or two of tinkering. From there, your wireframes can evolve rapidly taking shape with each use case, user journey and stakeholder requirement.
+
+Your wireframes will quickly grow into a useable prototype, all the while your "source" is simply a set of JSON files that can be easily read and understand by business analysts, power users, UX designers, and other knowledge worker in your team.
+
+We quickly realised that we could inject behaviour at runtime, and create executable wireframes. With a little styling, we found we could build sophisticated applications just using our JSON syntax - with very little coding.
+
+However, unlike traditional wireframes meta4 apps can create standalone, usable and valuable tools or even products in themselves.
+
+Let's get move on to creating your first <a href="UX---User-Experience">User Experience</a>. 
 
 Related Packages
 ----------------
