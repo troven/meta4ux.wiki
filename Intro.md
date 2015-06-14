@@ -15,9 +15,12 @@ As a bonus, we can store JSON (and therefore our application) in a database, ind
 
 Whilst inevitably some opinions and conventions are baked-in, our goal is to minimise them, provide a clean declarative syntax and tons of flexibility.
 
-Once you've achieved your market fit / minimal valuable product (MVP) - your technical budget and strategy may likely evolve away from meta4, but right now ... it's all about time to value. 
+Once you've achieved your market fit / minimal valuable product (MVP) - your technical budget and strategy may likely evolve away from meta4.
 
 When you do, we want your investment in business logic to be easily ported.
+
+But, right now ... it's all about time to value. 
+
 
 Wireframes
 ----------
