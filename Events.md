@@ -1,6 +1,12 @@
-Both Views and Models emit and consume events. 
+Both Views and Models emit and consume events during regular operation. 
 
-Meta4 UX is based on Backbone & Marionette, so all of those events are available.
+By listening to events, your app can respond and adapt appropriately.
+
+Meta4 UX is based on Backbone & Marionette, so all of those events are available as defaults.
+
+On top of that, each Widget will emit it's own specific events.
+
+In most cases, the useful events are called "action" and "navigate".
 
 
 User Actions
@@ -9,21 +15,25 @@ User Actions
 User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
 Business logic can be attached to events to provide your apps functionality and power your user experience.
 
-Certain Widgets fire 'action' events, in fact most of them will if you ask them nicely.
+Most widgets should be able to fire 'action' events, if you ask them nicely.
 
+User actions trigger an event named after themselves, prefixed by "action:" so that they don't conflict with internal events.
 
-Business Logic
---------------
+Widget Logic
+------------
 
-Some Widgets may respond directly to 'navigate' and 'action' events, but often you'll want to attach your own business logic.
+Some Widgets may respond directly to 'navigate' and 'action' events. The Home, Regions and CRUD components all interpret 'navigate' events.
 
-When the user interacts with your application, you'll want to perform some custom processing. 
+When the user interacts with your application, you want to perform some custom processing - execute a script. 
 
-Events are mapped to named scripts - basically, simple javascript files. 
+In short, events are mapped to named scripts using the "when" JSON object.
 
+Custom Logic
+------------
 
-An Example
-----------
+By carefully combining and configuring Widgets you can progres a long way before you need custom logic.
+
+The "when" syntax is straightforward, it maps an interval event name to a named script:
  
 	{
 		"id": "views:test",
@@ -34,10 +44,11 @@ An Example
 		}
 	}
 
+When 'hello' action event is fired, the associated script is executed within the context (as 'this') of the source component.
 
-When an event is fired, the associated script is executed in the context (as 'this') of the source component.
+Inevitably, for a non-trivial application, you'll want to attach your own business logic. 
 
-In this way, your scripts have full access to the underlying state and behaviour of your components. 
+Your scripts have full access to the underlying state and behaviour of your components. 
 
 The source of the event will be provided in the 'it' attribute. As usual, 'arguments' provides a list of all the parameters.
 
@@ -46,8 +57,8 @@ The source of the event will be provided in the 'it' attribute. As usual, 'argum
 
 Of course, carefully written scripts can be re-used in many situations within your application - even when triggered by different events.
 
-Component Events
-----------------
+Standard Events
+---------------
 
 Both Models and Views are capable of emitting events, and they frequently do.
 
@@ -56,4 +67,11 @@ Both Models and Views are capable of emitting events, and they frequently do.
 
 By binding to events using the "when" syntax, your app can take the appropriate course of action.
 
+A special "all" event is available for debugging, you can easily watch all events for a components by including the following snippet:
+
+	"when": {
+		"all": "console('debug %o %o %o', this, it, arguments)"
+	}
+
+Yes, you can also include raw Javascript as the script, but it's rarely a good idea for anything more a one or two liner.
 
