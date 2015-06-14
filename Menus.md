@@ -17,9 +17,16 @@ The two widgets, the trigger source and the listener, must share a common ancest
 
 Since in practice, all views are children of the 'home' view - this should happen auto-magically.
 
-To distinguish one 'action' or 'navigate' from another, a second parameter is passed that gives the action a unique name. 
+To distinguish one 'action' or 'navigate' from another, a second parameter is passed that gives the action a unique name.
 
-For action events, a second event is fired. This event is the action name with the 'action:' prefix. So a 'download' action would trigger an 'action:download' event. This makes it easy to handle them using the "when" syntax.
+Menu Action
+-----------
+
+As with all action events, a secondary event is fired that is named after the original action prefixed by 'action:'. 
+
+E.g. A 'download' action would trigger an 'action:download' event as well as an 'action' event. 
+
+This makes actions easier to process using the "when" syntax.
 
         "when": {
             "action:views:my_view": "scripts:debug.js",
