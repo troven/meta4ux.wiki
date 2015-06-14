@@ -26,14 +26,24 @@ UX Lifecycle
 
 It all starts with a web page, we'll call it "index.html". That page defines stylesheets, and any static HTML layout. 
 
-Then it loads a Javascript file called "index.js" - which is used to boot-up the meta4 application.
+Then it loads a Javascript file called "index.js" - which is used to boot-up the meta4 UX application.
 
-When the meta4 code has loaded, it requests a UX definition from the server. This definition contains the Views, Models, Templates & Scripts that power your application.
+This is a single-page application that translates a JSON UX definition into a running application. To improve performance, view definitions, templates and scripts are pre-compiled.
+
+Once the meta4 UX app has loaded, it requests a UX definition from the server. This JSON file contains the Views, Models, Templates & Scripts that represent your application.
+
+Once the UX definition is loaded, meta4 then downloads any plugins needed by the views, or the models.
+
+Next, any data models that need to be "prefetch"ed are downloaded. Now, the application is ready for use. Typically, all of this takes place within a few seconds. 
+
+Finally, the 'home' view is rendered. This initial view is the entry point for your user experience.
 
 <a href="Views">Views & Templates</a>
 ------------------
 
 At it's simplest, a View renders some HTML. Usually, by rendering an HTML template.
+
+meta4 is packaged with widgets that turn your JSON-based view definitions into a responsive, interactive application. 
 
 <a href="Models">Models & Collections</a>
 --------------------
@@ -49,4 +59,3 @@ Both Views and Models emit and consume events. These events drive the interactio
 
 User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
 Business logic can be attached to events to provide your apps functionality and power your user experience.
-
