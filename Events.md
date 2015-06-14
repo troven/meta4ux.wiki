@@ -2,9 +2,6 @@ Both Views and Models emit and consume events.
 
 Meta4 UX is based on Backbone & Marionette, so all of those events are available.
 
-	Views : render, show, initialize, destroy
-	Models: change, sync, add, delete, invalid
-
 
 User Actions
 ------------
@@ -33,7 +30,7 @@ An Example
 		"template": "<div data-action='hello'>Hello</div>",
 		"widget": "Template",
 		"when": {
-			"hello": "scripts:hello.js"
+			"action:hello": "scripts:hello.js"
 		}
 	}
 
@@ -48,4 +45,15 @@ The source of the event will be provided in the 'it' attribute. As usual, 'argum
 	console.log("Hello World: %o %o %o", this, it, arguments)
 
 Of course, carefully written scripts can be re-used in many situations within your application - even when triggered by different events.
+
+Component Events
+----------------
+
+Both Models and Views are capable of emitting events, and they frequently do.
+
+	Views : render, before:render, show, initialize, destroy
+	Models: change, sync, add, delete, invalid
+
+By binding to events using the "when" syntax, your app can take the appropriate course of action.
+
 
