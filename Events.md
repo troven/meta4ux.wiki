@@ -1,22 +1,32 @@
-Events & Business Logic
------------------------
+Both Views and Models emit and consume events. 
 
-Both Views and Models emit and consume events. These events drive the interaction between the components.
-
-User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
-Business logic can be attached to events to provide your apps functionality and power your user experience.
-
-Many events are fired depending upon the component, some common events are:
+Meta4 UX is based on Backbone & Marionette, so all of those events are available.
 
 	<b>Views:</b> render, show, invalid, valid
 	<b>Models:</b> change, sync, add, delete
 
-Events are mapped to scripts, the scripts are executed in the context of the component that triggered them.
+
+User Actions
+------------
+
+User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
+Business logic can be attached to events to provide your apps functionality and power your user experience.
+
+Certain Widgets fire 'action' events, in fact most of them will if you ask them nicely.
 
 
+Business Logic
+--------------
 
-An Example:
------------
+When the user interacts with your application, you'll want to perform some custom processing. 
+
+Events are mapped to named scripts - basically, simple javascript files. 
+
+When an event is fired, the associated script is executed in the context of the source component.
+
+
+An Example
+----------
  
 	{
 		"id": "views:test",
