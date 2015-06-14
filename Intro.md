@@ -5,7 +5,9 @@ You can find out more by reading <a href="UX---User-Experience">User Experience<
 Why does meta4 exist?
 ---------------------
 
-We wanted a quick way to sketch user interfaces for clients to experiment with whilst we worked on deeper problems. Our hypothesis was that we could go along with if we constrained ourselves to JSON.
+We wanted a quick way to sketch user interfaces. We wanted our clients to be able to experiment with UI ideas whilst we worked on deeper problems. 
+
+Our hypothesis was that we get a long way by constraining ourselves to JSON.
 
 Our goal was to assist development teams to expose ideas to stakeholders quickly, by providing a rapid prototyping framework that did not require any/much custom coding.
 
@@ -61,4 +63,3 @@ Dependencies & Libraries
 **jQuery**      So ubiquitous, it's nearly as common as Javascript. 
 
 Special thanks to: Jeremy Ashkenas, Derek Bailey, John Resig. we're not worthy.
-
