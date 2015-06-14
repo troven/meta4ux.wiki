@@ -19,6 +19,28 @@ In meta4, JSON is king. To define a working application, we need nothing more th
 
 It is definitely possible to build a useful CRUD-based business application with nothing more than a handful of JSON files. Throw in a few custom scripts, call out to a few micro-services - and you have a richly functional application with very little code.
 
+<a href="Views">Views & Templates</a>
+------------------
+
+A view is defined by a simple JSON object. At it's simplest, a view displays some HTML. Usually, by rendering an HTML template. 
+
+meta4 is packaged with widgets that turn your JSON-based view definitions into a responsive, interactive application. 
+
+<a href="Models">Models & Collections</a>
+--------------------
+
+Models define your data schema, the fields & validation plus any other properties needed for the underlying storage.
+
+Models are usually gathered into Collections.
+
+<a href="Events">Events & Scripts</a>
+----------------
+
+Both Views and Models emit and consume events. These events drive the interaction between the components.
+
+User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
+Business logic can be attached to events to provide your apps functionality and power your user experience.
+
 Let's get started with the User Experience. 
 
 UX Lifecycle
@@ -38,24 +60,3 @@ Next, any data models that need to be "prefetch"ed are downloaded. Now, the appl
 
 Finally, the 'home' view is rendered. This initial view is the entry point for your user experience.
 
-<a href="Views">Views & Templates</a>
-------------------
-
-At it's simplest, a View renders some HTML. Usually, by rendering an HTML template.
-
-meta4 is packaged with widgets that turn your JSON-based view definitions into a responsive, interactive application. 
-
-<a href="Models">Models & Collections</a>
---------------------
-
-Models define your data schema, the fields & validation plus any other properties needed for the underlying storage.
-
-Models are usually gathered into Collections.
-
-<a href="Events">Events & Scripts</a>
-----------------
-
-Both Views and Models emit and consume events. These events drive the interaction between the components.
-
-User actions can also trigger events, specifically the 'action' and 'navigate' events are most useful.
-Business logic can be attached to events to provide your apps functionality and power your user experience.
