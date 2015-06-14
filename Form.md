@@ -1,0 +1,1 @@
+The "Form" widget is another major component that encapsulates a lot of behaviour. It's job is to render a web form containing multiple fields, apply validate and display appropriate prompts to the user.
