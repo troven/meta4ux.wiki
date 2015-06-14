@@ -29,9 +29,7 @@ Many events are fired depending upon the component, some common events are:
 
 Events are mapped to scripts, the scripts are executed in the context of the component that triggered them.
 
-In this way, your scripts have full access to the underlying state and behaviour of your components.
 
-Of course, carefully written scripts can be re-used in many situations within your application - even when triggered by different events.
 
 An Example:
 -----------
@@ -44,4 +42,14 @@ An Example:
 			"hello": "scripts:hello.js"
 		}
 	}
+
+
+In this way, your scripts have full access to the underlying state and behaviour of your components. 
+
+The source of the event will be provided in the 'it' attribute.
+
+	# hello.js
+	console.log("Hello World: %o %o", this, it)
+
+Of course, carefully written scripts can be re-used in many situations within your application - even when triggered by different events.
 
