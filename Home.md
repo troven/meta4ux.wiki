@@ -1,11 +1,13 @@
-Home
-----
-
 Every meta4 application starts with a Home view. By convention, this is given the 'id' of "views:home".
 
 The Home view is rendered as soon as meta4 is loaded by the client - whether web browser, phone gap or Cordova.
 
-The Home view is a navigation view, so it expects to have a nested "views" definition.
+The Home view should contain a 'Home' widget. This provides common scaffolding for most UI use cases.
+
+Home Widget
+-----------
+
+The Home widget is a navigation view, so it expects to have a nested "views" definition.
 
 
 	{
@@ -24,9 +26,20 @@ The Home view is a navigation view, so it expects to have a nested "views" defin
 		}
 	}
 
+Regions
+-------
+
 The Home widget will automatically render the header, body & footer. See <a href="Regions">Regions</a> for more information.
 
-It also listens for 'navigate' events emitted by the nested views. If that navigate event targets a known view, it will be rendered in the 'body' region.
+Events
+------
+
+The Home widget also listens for 'navigate' events emitted by the nested views. 
+
+If that event targets a known view, it will be de-referenced and rendered in the 'body' region.
+
+Navigation
+----------
 
 In this way, you could include a 'MenuButton' or 'MenuList' widget in the header, and it will refresh the body with the appropriate view.
 
