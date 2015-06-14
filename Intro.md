@@ -4,16 +4,14 @@ meta4 helps you to experiment, test hypotheses and iterate towards product/marke
 
 meta4 employs a declarative approach to constructing interactive software. You describe what you want to achieve, and let meta4 worry about the 'how'.
 
-Our goal is to augment traditional development, in practice meta4 apps organically grow into full blown software applications.
-
 Why does meta4 exist?
 ---------------------
 
 We wanted a quick way to sketch user interfaces for clients to experiment with whilst we worked on deeper problems. Our hypothesis was that we could go along with if we constrained ourselves to JSON.
 
-As a bonus, we can store JSON (and therefore our application) in a database, index it with a search engine, and (re)generate it in batch or interactively - perhaps by interrogating the schema of a legacy SQL database.
+Our goal was to assist development teams to expose ideas to stakeholders quickly, by providing a rapid prototyping framework that did not require any/much custom coding.
 
-Whilst inevitably some opinions and conventions are baked-in, our goal is to minimise them, provide a clean declarative syntax and tons of flexibility.
+Whilst inevitably some opinions and conventions had to be baked-in, our goal was to minimise them, provide a clean declarative syntax and reserve tons of flexibility.
 
 Once you've achieved your market fit / minimal valuable product (MVP) - your technical budget and strategy may likely evolve away from meta4.
 
@@ -36,6 +34,8 @@ Your wireframes will quickly grow into a useable prototype, all the while your "
 We quickly realised that we could inject behaviour at runtime, and create executable wireframes. With a little styling, we found we could build sophisticated applications just using our JSON syntax - with very little coding.
 
 However, unlike traditional wireframes meta4 apps can create standalone, usable and valuable tools or even products in themselves.
+
+As a bonus, we wanted to be able to store our JSON (and therefore our application) in a database, index it with a search engine, and (re)generate it in batch or interactively - perhaps by interrogating the schema of a legacy SQL database.
 
 Let's get move on to creating your first <a href="UX---User-Experience">User Experience</a>. 
 
