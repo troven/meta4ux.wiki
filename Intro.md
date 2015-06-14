@@ -53,3 +53,14 @@ Related Packages
 **meta4beta** combines the client & server with examples & demonstrations.
 
 To get started, download <a href="https://github.com/troven/meta4beta">meta4beta</a> and follow the simple instructions.
+
+Dependencies & Libraries
+------------------------
+
+**Backbone**    A light weight data modelling library. 
+**Marionette**  A Backbone based view and user interaction library. 
+**Underscore**  A light weight swiss army knife, great collection handling tools.
+**jQuery**      So ubiquitous, it's nearly as common as Javascript. 
+
+Thanks Jeremy Ashkenas, Derek Bailey, John Resig,.
+
