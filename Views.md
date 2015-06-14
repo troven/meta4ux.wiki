@@ -101,7 +101,7 @@ Working with Views
 
 Definitions in one part of the app can be re-used in another. At runtime the view's "id" is what governs it's identity and therefore, the lookup process - not the actual file name.
 
-An 'id' should be unique within the application and not contain alphanumeric and basic punctation - but definitely <i>no spaces, no @ symbols, and moustaches }{</i>.
+An 'id' should be unique within the application and may be alphanumeric with basic punctation - but definitely <i>no spaces, no @ symbols, and moustaches }{</i>.
 
 It's good practice to define each view in it's own JSON file, with an 'id' that matches it's path within your project - for example: views:my_tabs would be stored in ./views/my_tabs.json
 
