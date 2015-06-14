@@ -7,9 +7,9 @@ Why does meta4 exist?
 
 We wanted a quick way to sketch user interfaces. We wanted our clients to be able to experiment with UI ideas whilst we worked on deeper problems. 
 
-Our hypothesis was that we get a long way by constraining ourselves to JSON.
-
 Our goal was to assist development teams to expose ideas to stakeholders quickly, by providing a rapid prototyping framework that did not require any/much custom coding.
+
+Our hypothesis was that JSON was expressive enough to represent quite complex applications as a wireframe - but it would need a little help to become interactive.
 
 Whilst inevitably some opinions and conventions had to be baked-in, our goal was to minimise them, provide a clean declarative syntax and reserve tons of flexibility.
 
