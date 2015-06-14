@@ -10,7 +10,7 @@ Packages
 
 **meta4beta** combines the client & server with examples & demonstrations.
 
-To get started, download <https://github.com/troven/meta4beta>meta4beta</a> and follow the simple instructions.
+To get started, download <a href="https://github.com/troven/meta4beta">meta4beta</a> and follow the simple instructions.
 
 Defining a User Experience
 --------------------------
