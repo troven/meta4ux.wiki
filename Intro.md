@@ -1,6 +1,32 @@
-meta4ux makes it easy to create prototypes, MVPs or DevOps UIs.
+meta4 makes it easy to create responsive, feature-rich prototypes, MVPs or DevOps apps that target both mobiles and desktops. To do this, meta4 employs a declarative approach to constructing software.
 
-It's employs a declarative approach to defining & binding Models, Views and business logic together.
+Whilst inevitably some opinions and conventions are baked-in, our goal is to minimise them, provide a clean declarative syntax and tons of flexibility.
+
+Packages
+--------
+**meta4ux** is the client-side engine that renders the app's User Experience
+**meta4node** is the NodeJS engine that powers a light-weight web-based API  
+**meta4beta** combines the client & server with examples & demonstrations.
+
+To get started, download <https://github.com/troven/meta4beta>meta4beta</a> and follow the simple instructions.
+
+Defining a User Experience
+--------------------------
+
+In meta4, JSON is king. To define a working application, we need nothing more than a few JSON files.
+
+It possible to build a useful CRUD-based business application with nothing more than a handful of JSON files. Throw in a few custom scripts, call out to a few micro-services - and you have a richly functional application with very little code.
+
+Let's get started with the User Experience. 
+
+UX Lifecycle
+------------
+
+It all starts with a web page, we'll call it "index.html". That page defines stylesheets, and any static HTML layout. 
+
+Then it loads a Javascript file called "index.js" - which is used to boot-up the meta4 application.
+
+When the meta4 code has loaded, it requests a UX definition from the server. This definition contains the Views, Models, Templates & Scripts that power your application.
 
 <a href="Views">Views & Templates</a>
 ------------------
@@ -14,8 +40,8 @@ Models define your data schema, the fields & validation plus any other propertie
 
 Models are usually gathered into Collections.
 
-<a href="Events">Events & Business Logic</a>
------------------------
+<a href="Events">Events & Scripts</a>
+----------------
 
 Both Views and Models emit and consume events. These events drive the interaction between the components.
 
