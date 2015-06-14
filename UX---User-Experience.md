@@ -20,7 +20,7 @@ At it's simplest, a view displays some HTML. Usually, by rendering an HTML templ
 
 meta4 widgets act upon these view definitions to create a responsive, interactive user interface. 
 
-When the meta4 begins, the <a href="Home-View">Home View</a> is rendered first. It's the responsibility of the Home View to take the management of the user's experience.
+When the meta4 begins, the <a href="Home-View">Home View</a> is rendered first. It's the responsibility of the Home View to take care of the user.
 
 
 <a href="Models">Models & Collections</a>
