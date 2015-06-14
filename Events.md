@@ -22,11 +22,13 @@ User actions trigger an event named after themselves, prefixed by "action:" so t
 Widget Logic
 ------------
 
-Some Widgets may respond directly to 'navigate' and 'action' events. The Home, Regions and CRUD components all interpret 'navigate' events.
+Some Widgets may respond directly to 'navigate' and 'action' events. 
 
-When the user interacts with your application, you want to perform some custom processing - execute a script. 
+The <a href="Home">Home</a>, <a href="Regions">Regions</a> and <a href="CRUD">CRUD</a> components can process 'navigate' events. Other Widgets such as <a href="Menus">Menus</a> fire  'navigate' events.
 
-In short, events are mapped to named scripts using the "when" JSON object.
+When the user interacts with your application, you want to perform some custom processing - execute a script. These intentions are carried by the 'action' events.
+
+Events are mapped to named scripts using the "when" JSON object.
 
 Custom Logic
 ------------
