@@ -20,7 +20,7 @@ A Collection of models represent the actual data, each of which conform to the m
             "comment": {
                 "label": "Comment",
 			     "type": "string"
-		    },
+		    }
 		}
 	} 
 
