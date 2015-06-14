@@ -4,25 +4,6 @@ The UX JSON definitions is typically served to the browser client from the meta4
 
 On your disk, an application is just a bunch of .json, .js and .html files that get packaged up together.
 
-UX Lifecycle
-------------
-
-It all starts with a web page, we'll call it "index.html". That page defines stylesheets, and any static HTML layout. 
-
-Then it loads a Javascript file called "index.js" - which is used to boot-up the meta4 UX single-page application (SPA).
-
-Once the meta4 UX scripts have loaded, it requests a UX definition from the server. 
-
-This JSON file contains the Views, Models, Templates & Scripts that represent your application. 
-
-Based on that definition, meta4 downloads any plugins needed by the views, or the models.
-
-To improve performance, view definitions, templates and scripts are pre-compiled.
-
-Next, any data models that need to be "prefetch"ed are downloaded. Now, the application is ready for use. Typically, all of this takes place within a few seconds. 
-
-Finally, the 'home' view is rendered. This initial view is the entry point for your user experience.
-
 Defining a User Experience
 --------------------------
 
