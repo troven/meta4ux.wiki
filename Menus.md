@@ -9,13 +9,23 @@ Almost application requires some structured navigation. These are captured by th
         ]
     }
 
-Both of these widgets fire "select", "action" and "navigate" events whenever an option is chosen. They **do not** invoke the actual navigation process directly.
+Menu Models
+-----------
+
+The list of items rendered by the Menu widgets are declared in a "collection". In this example, we have inlined the definitions. In production, you may wish to define a Model and use it by referencing the string name of your menu model.
+
+Menu Events
+-----------
+
+All Menu widgets fire "select", "action" and "navigate" events whenever an option is chosen. 
+
+They **do not** invoke the actual navigation process directly.
 
 Instead, navigation-aware widgets like <a href="Home">Home</a> and <a href="Regions">Regions</a> listen to their sub-views for those events and invoke the corresponding view.
 
-The two widgets, the trigger source and the listener, must share a common ancestor.
+Given that events bubble up through the view hierarchy, that means our two collaborating widgets - the trigger source (menu) and the listener (navigator), must share a common ancestor.
 
-Since in practice, all views are children of the 'home' view - this should happen auto-magically.
+Since in practice, this should happen auto-magically. All of our application views are children of the 'views:home' view, and that is rendered by the <a href="Home">Home</a> widget, which handles navigation events and displays the related view.
 
 To distinguish one 'action' or 'navigate' from another, a second parameter is passed that gives the action a unique name.
 
