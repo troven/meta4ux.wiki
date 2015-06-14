@@ -7,9 +7,11 @@ meta4 employs a declarative approach to constructing interactive software. You d
 Wireframes
 ----------
 
-We call our applications 'wireframes' because they are ideal at early stages of a project, giving you something to work with with only a few hour tinkering. From there, they evolve rapidly taking shape with each use case, user journey and stakeholder requirement.
+We call our applications 'wireframes' because they are amazingly helpful at early stages of a new project. However, unlike wireframes they, in fact, usable and valuable products in themselves.
 
-Your wireframes will quickly grow into a useable prototype, all the while your "source" is simply a set of JSON files that can be easily read and understand by business analysts, power users, UX designers, and other knowledge worker in your team. 
+You can have something to work with with only a hour or two of tinkering. From there, your wireframes can evolve rapidly taking shape with each use case, user journey and stakeholder requirement.
+
+Your wireframes will quickly grow into a useable prototype, all the while your "source" is simply a set of JSON files that can be easily read and understand by business analysts, power users, UX designers, and other knowledge worker in your team.
 
 We quickly realised that we could inject behaviour at runtime, and create executable wireframes. With a little styling, we found we could build sophisticated applications just using our JSON syntax - with very little coding.
 
