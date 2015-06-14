@@ -1,16 +1,14 @@
 Almost application requires some structured navigation. These are captured by the MenuButton and MenuList widgets.
 
+
+
     {
-        "id": "views:my_btn_test",
+        "id": "views:btn_test",
         "widget": "MenuButton",
         "collection": [
-            { "id": "item_1", "label": "Item 1" },
-            { "id": "item_2", "label": "Item 2" }
-        ],
-        "when": {
-            "action:item_1": "scripts:debug.js",
-            "action:item_2": "scripts:debug.js"
-        }
+            { "id": "views:my_view", "label": "View 1" },
+            { "id": "views:my_view_2", "label": "View 2" }
+        ]
     }
 
 Both of these widgets fire "select", "action" and "navigate" events whenever an option is chosen. They do not invoke the actual navigation process directly.
@@ -25,5 +23,8 @@ To distinguish one 'action' or 'navigate' from another, a second parameter is pa
 
 For action events, a second event is fired. This event is the action name with the 'action:' prefix. So a 'download' action would trigger an 'action:download' event. This makes it easy to handle them using the "when" syntax.
 
-
+        "when": {
+            "action:views:my_view": "scripts:debug.js",
+            "action:views:my_view_2": "scripts:debug.js"
+        }
 
