@@ -2,7 +2,7 @@ Every meta4 application starts with a Home view. By convention, this is given th
 
 The Home view is rendered as soon as meta4 is loaded by the client - whether web browser, phone gap or Cordova.
 
-The Home view should contain a 'Home' widget. This provides common scaffolding for most UI use cases.
+The Home view should use the 'Home' widget. This provides common scaffolding for most UI use cases.
 
 Home Widget
 -----------
