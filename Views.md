@@ -29,8 +29,8 @@ The "template" parameter allows you to use Moustache {{var}} syntax to render th
     }
 
 
-Collections Views
------------------
+Collection Views
+----------------
 
 Frequently, you want to render a list of related items. Collection views accept "collection" of models and will (usually) render each one sequentially.
 
