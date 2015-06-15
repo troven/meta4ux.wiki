@@ -1,6 +1,6 @@
 Regions are named areas of the UI - for example, 'header', 'body' and 'footer'.
 
-They automatically render any nested views with a matching name. 
+They automatically render any nested views with a matching name. When combined with 'action' and 'navigate' events, they allow a rich UI to be composed with minimal effort.
 
 Nested Views
 ------------
