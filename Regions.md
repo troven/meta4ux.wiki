@@ -5,10 +5,10 @@ They automatically render any nested views with a matching name.
 Nested Views
 ------------
 
-Regions supports nested views. Any view that is named after one of widget's regions is auto-magically rendered. We've seen that with 'header', 'body', and 'footer' views and in the CRUD widget. 
+Using named views, we can map a local name to a global view. For example, the CRUD widget maps user actions to the appropriate view - actions that correspond with local views are rendered into the 'body' region.
 
-Using region names in this way you can map a local name to a global view. You map the navigation and actions of your view using local view names. In this way, you can swap out them out later by simply referencing an alternate global view. 
-
+Reusing Views
+-------------
 For example, we might start out by sharing the 'edit' view between the 'create' and 'update' CRUD views. 
 
     {
@@ -35,8 +35,8 @@ Then as you need to vary them, you simply replace them:
 
 All of the logic that depends on 'create' and 'update' views will continue to work.
 
-Navigation & Regions
---------------------
+Navigation Views
+----------------
 
 Regions provide way to swap out one user experience for another, as the user navigates around.
 
