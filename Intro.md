@@ -11,6 +11,8 @@ Our goal was to assist development teams to expose ideas to stakeholders quickly
 
 Our hypothesis was that JSON was expressive enough to represent quite complex applications as a wireframe - but it would need a little help to become interactive.
 
+Of course it had to be a single-page application, it needed to be fluid & responsive. It needed to work via the browser or on a mobile/tablet via Cordova. Any data that it captures should be retained. Perhaps, even the user's click stream should be recorded and analysed.
+
 Whilst inevitably some opinions and conventions had to be baked-in, our goal was to minimise them, provide a clean declarative syntax and reserve tons of flexibility.
 
 Once you've achieved your market fit / minimal valuable product (MVP) - your technical budget and strategy may likely evolve away from meta4.
