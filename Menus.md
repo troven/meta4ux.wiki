@@ -14,7 +14,7 @@ Menu Models
 
 In this example, we have inlined the definitions. The list of items rendered by the Menu widgets are declared in a "collection" array. 
 
-In production, you may wish to define a Model and use it by referencing the string name of your menu model.
+In production, you may wish to define a Model. You can then use it by referencing the Collection that represents your menu.
 
         "collection": "menu_main"
 
@@ -46,4 +46,3 @@ This makes actions easier to process using the "when" syntax.
             "action:views:my_view": "scripts:debug.js",
             "action:views:my_view_2": "scripts:debug.js"
         }
-
