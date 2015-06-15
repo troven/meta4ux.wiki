@@ -1,17 +1,3 @@
-Regions are named areas of the UI - for example, 'header', 'body' and 'footer'.
-
-They are rendered by Widgets such as Home, Regions and CRUD. 
-
-The actual regions name are usually fixed by the implementation of the widget itself. 
-
-However, what gets rendered into those regions is under the control of the UX component.
-
-Regions react to 'navigate' events, they change their body view to one specified by the event's parameters:
-
-    this.trigger("navigate", "views:my_view", { data: "goes here" })
-  
-Menu widgets, for example, use their 'id' attribute as the view.
-
 Nested Views
 ------------
 
@@ -45,4 +31,18 @@ Then as you need to vary them, you simply replace them:
 
 All of the logic that depends on 'create' and 'update' views will continue to work.
 
+Regions
+-------
+
+Regions are named areas of the UI - for example, 'header', 'body' and 'footer'.
+
+They automatically render any nested views that match any region name. 
+
+Regions provide way to swap out one user experience for another, as the user navigates around.
+
+The actual names themselves are specified by each widget's - for example: the Home, Regions and CRUD all support the standard header/body/footer named regions. 
+
+In some widgets, like the Menus, clicking an item invokes a navigate event, where the 'id' attribute of the menu model is used as a view.
+
+In this way a region acts as a view switcher, allowing models within a collection to represent views.
 
