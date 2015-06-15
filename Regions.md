@@ -15,13 +15,13 @@ For example, we might start out by sharing the 'edit' view between the 'create' 
         "id": "views:crud_1",
         "widget": "CRUD",
         "views": {
-           "create": "views:crud_1/edit",
+           "create": "update",
            "read": "views:crud_1/read",
            "update": "views:crud_1/edit"
         }
     }
 
-Then as you need to vary them, you simply replace them:
+Equally, we may start out with a simple embedded view definition and later re-factor it it's own JSON file as it grows in complexity. 
 
     {
         "id": "views:crud_1",
@@ -33,7 +33,7 @@ Then as you need to vary them, you simply replace them:
         }
     }
 
-All of the logic that depends on 'create' and 'update' views will continue to work.
+All of the logic that depends on 'create' and 'update' views should continue to work too.
 
 Navigation Views
 ----------------
