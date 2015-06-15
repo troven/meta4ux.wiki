@@ -1,5 +1,7 @@
 meta4 employs a declarative approach to constructing interactive software. You describe what you want to achieve, and let meta4 worry about the 'how'.
 
+With meta4 you can build rich client Javascript apps armed with nothing more than a text editor and some guy called JSON.
+
 You can find out more by reading <a href="UX---User-Experience">User Experience</a>. 
 
 Why does meta4 exist?
