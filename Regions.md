@@ -1,3 +1,7 @@
+Regions are named areas of the UI - for example, 'header', 'body' and 'footer'.
+
+They automatically render any nested views that match any region name. 
+
 Nested Views
 ------------
 
@@ -31,12 +35,8 @@ Then as you need to vary them, you simply replace them:
 
 All of the logic that depends on 'create' and 'update' views will continue to work.
 
-Regions
--------
-
-Regions are named areas of the UI - for example, 'header', 'body' and 'footer'.
-
-They automatically render any nested views that match any region name. 
+Navigation & Regions
+--------------------
 
 Regions provide way to swap out one user experience for another, as the user navigates around.
 
