@@ -1,4 +1,4 @@
-meta4 makes it easy to create responsive, feature-rich prototypes, MVPs or DevOps apps that target both mobiles and desktops.
+meta4 makes it easy to create responsive, feature-rich prototypes, MVPs or DevOps apps that target both mobiles and desktops - no coding required.
 
 meta4 helps you to experiment, test hypotheses and iterate towards product/market fit before investing too much into hard-baked software.
 
