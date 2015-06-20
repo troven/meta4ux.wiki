@@ -35,26 +35,31 @@ Remember, you can omit model-level schema and it will be inferred from the View 
 
 An Example
 ----------
-As with most meta4 definitions, a model needs an identity. A simple, short name will suffice.
-
-A Collection of models represent the actual data, each of which conform to the model definition.
-
 
 	{ 
         "id": "things",
-		"type": "Default",
+		"type": "Local",
 		"isClient": true,
-		"isServer": true,
+		"isServer": false,
+		"when": {
+			"change": "scripts:things/change.js"
+		},
 		"schema": {
             "label": {
                 "label": "Label",
-			     "type": "string"
+			     "type": "string",
+				 "validation": ["required"]
 		    },
             "comment": {
                 "label": "Comment",
-			     "type": "string"
+			     "type": "string",
+				 "required": false
 		    }
-		}
+		},
+		"data": [
+			{ "id": "t1", "label": "Thing One", "comment": "Comment One" },
+			{ "id": "t2", "label": "Thing Two", "comment": "Comment Two" }
+		]
 	} 
 
 
