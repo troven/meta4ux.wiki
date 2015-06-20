@@ -4,9 +4,9 @@ We talk about Collections of Models. A Model is an instance of a collection's da
 
 Each collection is described by some meta-data and populated with zero or many instances. Some meta-data applies to the collection, and some to each instance of the model.
 
-For example, a "schema" is interpreted as belonging to each collection. Meta4 favours schema-free databases AKA NoSQL. 
+A "schema" is interpreted as representing an abstract model. Meta4 favours schema-free databases AKA NoSQL. 
 
-Of course, they are declared using JSON objects. 
+The "data" field represents static model data that will be added to the collection.
 
 Persistence
 -----------
@@ -33,8 +33,21 @@ Any validation included in the schema is enforced by the client (and soon, the s
 
 Remember, you can omit model-level schema and it will be inferred from the View schema. For prototyping this is probably the best idea. It's easy to retrofit the model-level validation once your creation is working.
 
+Static Models
+----------
+
+Most applications have relatively static data, such as menu lists, drop down options or action lists.
+
+In the early stages your instance data can be declared as a "collection" Array inside the view defintion itself.
+
+As your application grows, you might need to re-use the same data elsewhere. Then you'd move your static data into the model definition itself.
+
+
 An Example
 ----------
+
+Of course, they are declared using JSON objects. This example represents a static data model. The "isServer" will be ignored - so changes will not be persisted.
+
 
 	{ 
         "id": "things",
