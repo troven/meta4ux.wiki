@@ -53,7 +53,7 @@ An Example
 
 Of course, they are declared using JSON objects. This example represents a static "data" model. 
 
-Because of the static, the "isServer" will be ignored - so changes will not be persisted even if you change the "type" from "Local" to "Default".
+Because of the "data" array - the "isServer" will be ignored. Changes will not be persisted even if you change the "type" from "Local" to a remote persistance adapter such as "Default".
 
 A custom script is triggered when any field value changes. It also includes validation including a short-hand for mandatory/optional fields.
 
