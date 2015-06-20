@@ -35,7 +35,7 @@ Take care that any Widgets (e.g. Form) editing the data also share the same vali
 Static Data
 ------------
 
-Most applications have relatively static data, such as menu lists, drop down options or action lists.
+Most applications have relatively static data such as menu lists, drop down options or action lists.
 
 In the early stages your instance data can be declared as a "collection" Array inside the view defintion itself.
 
