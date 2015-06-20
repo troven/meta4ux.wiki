@@ -4,9 +4,7 @@ We talk about Collections of Models. A Model is an instance of a collection's da
 
 Each collection is described by some meta-data and populated with zero or many instances. Some meta-data applies to the collection, and some to each instance of the model.
 
-A "schema" is interpreted as representing an abstract model. Meta4 favours schema-free databases AKA NoSQL. 
-
-The "data" field represents static model data that will be added to the collection itself.
+An optional "schema" gives your data some structure. It describes the fields in more detail. Meta4 favours schema-free databases AKA NoSQL.
 
 Persistence
 -----------
@@ -24,13 +22,6 @@ The internal LokiJS database is suitable for thousands of models. It's great for
 ** Mongo - remote data using MongoDB Adapter on the server
 
 ** Others - if you need other stores such as OrientDB, CouchDB, SQL or ElasticSearch  - just ask nicely.
-
-Client Models
--------------
-
-On the UX client, they are implemented as <a href="http://backbonejs.org/">Backbone Collections</a>, inheriting their basic behaviours and triggering standard Backbone events.
-
-On the topic of events, you can use the [[Events]] "when" syntax to hook-up your own logic when data changes, or is reloaded from the server.
 
 Schema 
 ------
@@ -50,6 +41,16 @@ In the early stages your instance data can be declared as a "collection" Array i
 
 As your application grows, you might need to re-use the same data elsewhere. Then you'd move your static data into the model definition itself.
 
+Client Events
+-------------
+
+On the UX client, they are implemented as <a href="http://backbonejs.org/">Backbone Collections</a>, inheriting their basic behaviours and triggering standard Backbone events.
+
+On the topic of events, you can use the [[Events]] "when" syntax to hook-up your own logic when data changes, or is reloaded from the server.
+
+You can hook into specific fields, such as "change:qty" to trigger a re-calculation of an order's total.
+
+The Collection itself and each schema field honour the "when" syntax to bind custom business logic to your data.
 
 An Example
 ----------
