@@ -17,7 +17,10 @@ Collections are flexible in their choice of storage technologies. By default, me
 
 The internal LokiJS database is suitable for thousands of models. It's great for small teams or during development. Switching between data stores is relatively painless.
 
-Swapping out LokiJS for MongoDB, OrientDB, CouchDB, SQL or ElasticSearch is possible too.
+** Local - client-side local data
+** Default - remote data using LokiJS
+** Mongo - remote data using MongoDB Adapter on the server
+** Others - if you need other stores such as OrientDB, CouchDB, SQL or ElasticSearch  - just ask nicely.
 
 Client Models
 -------------
@@ -46,7 +49,11 @@ As your application grows, you might need to re-use the same data elsewhere. The
 An Example
 ----------
 
-Of course, they are declared using JSON objects. This example represents a static data model. The "isServer" will be ignored - so changes will not be persisted.
+Of course, they are declared using JSON objects. This example represents a static "data" model. 
+
+Because of the static, the "isServer" will be ignored - so changes will not be persisted even if you change the "type" from "Local" to "Default".
+
+A custom script is triggered when any field value changes. It also includes validation including a short-hand for mandatory/optional fields.
 
 
 	{ 
