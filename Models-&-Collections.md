@@ -18,8 +18,11 @@ Collections are flexible in their choice of storage technologies. By default, me
 The internal LokiJS database is suitable for thousands of models. It's great for small teams or during development. Switching between data stores is relatively painless.
 
 ** Local - client-side local data (menus, actions, dropdowns)
+
 ** Default - remote data using LokiJS (your domain data)
+
 ** Mongo - remote data using MongoDB Adapter on the server
+
 ** Others - if you need other stores such as OrientDB, CouchDB, SQL or ElasticSearch  - just ask nicely.
 
 Client Models
