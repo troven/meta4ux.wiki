@@ -1,4 +1,4 @@
-Collections represent your data. They are collective nouns - products, people, places.
+Collections represent your data. They are collective nouns - products, people, places. This is your problem domain's data model. Your database, if you prefer.
 
 We talk about Collections of Models. A Model is an instance of a collection's data - an individual person, place or product.
 
@@ -6,7 +6,7 @@ Each collection is described by some meta-data and populated with zero or many i
 
 A "schema" is interpreted as representing an abstract model. Meta4 favours schema-free databases AKA NoSQL. 
 
-The "data" field represents static model data that will be added to the collection.
+The "data" field represents static model data that will be added to the collection itself.
 
 Persistence
 -----------
@@ -17,8 +17,8 @@ Collections are flexible in their choice of storage technologies. By default, me
 
 The internal LokiJS database is suitable for thousands of models. It's great for small teams or during development. Switching between data stores is relatively painless.
 
-** Local - client-side local data
-** Default - remote data using LokiJS
+** Local - client-side local data (menus, actions, dropdowns)
+** Default - remote data using LokiJS (your domain data)
 ** Mongo - remote data using MongoDB Adapter on the server
 ** Others - if you need other stores such as OrientDB, CouchDB, SQL or ElasticSearch  - just ask nicely.
 
@@ -32,9 +32,11 @@ On the topic of events, you can use the [[Events]] "when" syntax to hook-up your
 Schema 
 ------
 
-Any validation included in the schema is enforced by the client (and soon, the server). However, take care that any Forms editing the data also share the same validation rules.
-
 Remember, you can omit model-level schema and it will be inferred from the View schema. For prototyping this is probably the best idea. It's easy to retrofit the model-level validation once your creation is working.
+
+Any validation included in the schema is enforced by the client (and soon, the server) regardless of how it is modified.
+
+Take care that any Widgets (e.g. Form) editing the data also share the same validation rules. If not your models may be invalid - and therefore not save, but the Form will not notify the user (yet).
 
 Static Data
 ------------
