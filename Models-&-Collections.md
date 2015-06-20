@@ -44,13 +44,17 @@ As your application grows, you might need to re-use the same data elsewhere. The
 Client Events
 -------------
 
-On the UX client, they are implemented as <a href="http://backbonejs.org/">Backbone Collections</a>, inheriting their basic behaviours and triggering standard Backbone events.
+On the UX client, they are implemented as <a href="http://backbonejs.org/">Backbone Collections</a>, inheriting their basic behaviours and triggering from standard Backbone events.
 
-On the topic of events, you can use the [[Events]] "when" syntax to hook-up your own logic when data changes, or is reloaded from the server.
+You can use the [[Events]] "when" syntax to hook-up your own logic when data changes, or is reloaded from the server. 
 
-You can hook into specific fields, such as "change:qty" to trigger a re-calculation of an order's total.
+		"when": {
+			"change:qty": "scripts:cart/updateTotals.js"
+		}
 
 The Collection itself and each schema field honour the "when" syntax to bind custom business logic to your data at the appropriate level of granularity.
+
+You can hook into specific fields, such as "change:qty" to trigger a re-calculation of an order's total.
 
 Server Events
 -------------
@@ -93,4 +97,5 @@ A custom script is triggered when any field value changes. It also includes vali
 		]
 	} 
 
+** NOTE: Collection IDs do not use the models: namespace, as with views:, templates: and scripts: - this won't change. It makes business logic code so much cleaner.
 
