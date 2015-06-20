@@ -33,8 +33,8 @@ Any validation included in the schema is enforced by the client (and soon, the s
 
 Remember, you can omit model-level schema and it will be inferred from the View schema. For prototyping this is probably the best idea. It's easy to retrofit the model-level validation once your creation is working.
 
-Static Models
-----------
+Static Data
+------------
 
 Most applications have relatively static data, such as menu lists, drop down options or action lists.
 
