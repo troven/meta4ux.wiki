@@ -1,16 +1,22 @@
 **Who is Meta4 aimed at?**
 
-Our goal is to help people create useful apps without having to resort to low-level programming.
+Our goal is to help people create useful apps without having to resort to low-level programming. 
 
-If you're not scared of HTML - you should be able to build a rich, interactive, scalable web and mobile app.
+If you know a little HTML - then you can build an app. Just learn the basic JSON syntax and play with the examples.
 
-We believe there is a sweet-spot between a static (or HTML) wireframe and building an app using lower level tools such as NodeJS, Python or Ruby.
+**Aren't they other tools that do this?**
 
-**Does that mean it will impose a limit on my ambitions?**
+We believe there is a sweet-spot between a static (or HTML) wireframe and building an app using lower level tools such as NodeJS, Python or Ruby. 
+
+There are some commercial services that provide drag-n-drop app building (coming soon to meta4 :-) but they don't let you go native if you need to. They are usually lock you into that platform.
+
+**Does meta4 impose a limit on my ambitions?**
 
 Hopefully not, the basic structure of models, views and business logic is a proven pattern. 
 
 The recursive and referential nature of the UX JSON objects is a powerful shift. Combined with event-based and action-based scripting, pretty much anything is possible.
+
+And of course, you can also create (or contract someone) to create your own plugins, storage adapters, widgets or APIs. You just need a little Javascript / NodeJS knowledge - and some patience.
 
 **What about APIs?**
 
