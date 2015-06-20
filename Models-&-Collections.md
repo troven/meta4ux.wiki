@@ -50,7 +50,12 @@ On the topic of events, you can use the [[Events]] "when" syntax to hook-up your
 
 You can hook into specific fields, such as "change:qty" to trigger a re-calculation of an order's total.
 
-The Collection itself and each schema field honour the "when" syntax to bind custom business logic to your data.
+The Collection itself and each schema field honour the "when" syntax to bind custom business logic to your data at the appropriate level of granularity.
+
+Server Events
+-------------
+
+Coming soon
 
 An Example
 ----------
