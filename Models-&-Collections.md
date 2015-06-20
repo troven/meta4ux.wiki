@@ -22,7 +22,7 @@ Swapping out LokiJS for MongoDB, OrientDB, CouchDB, SQL or ElasticSearch is poss
 Client Models
 -------------
 
-On the UX client, they are implemented as <a href="http://backbonejs.org/">xBackbone Collections</a>, inheriting their basic behaviours and triggering standard Backbone events.
+On the UX client, they are implemented as <a href="http://backbonejs.org/">Backbone Collections</a>, inheriting their basic behaviours and triggering standard Backbone events.
 
 On the topic of events, you can use the [[Events]] "when" syntax to hook-up your own logic when data changes, or is reloaded from the server.
 
