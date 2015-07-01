@@ -1,8 +1,8 @@
-meta4 embraces a declarative approach to constructing software, favouring JSON over code.
+The goal of meta4 is to enable non-technical entrepreneurs to build a rich, functional web applications in just a few days, so they can start validating their ideas and selling to customers sooner.
 
-meta4 makes it easy to create responsive, feature-rich prototypes, MVPs or DevOps apps that target both mobiles and desktops - little or no coding required.
+That means you can create responsive, feature-rich prototypes, MVPs or DevOps apps that target both mobiles and desktops - little or no coding required.
 
-meta4 helps you to experiment, test hypotheses and iterate towards product/market fit before investing too much into hard-coded software.
+meta4 helps you to experiment, test hypotheses and iterate towards product/market fit before investing  into hard-coded software. 
 
 You describe what you want to achieve, and let meta4 worry about the 'how'.
 
