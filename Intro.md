@@ -1,15 +1,13 @@
+Why meta4?
+----------
+
+Do you need a quick way to build a single page app for internal users or clients? 
+
 meta4 employs a declarative approach to constructing interactive software. You describe what you want to achieve, and let meta4 worry about the 'how'.
 
 With meta4 you can build rich client Javascript apps armed with nothing more than a text editor and some guy called JSON.
 
 You can find out more by reading <a href="UX---User-Experience">User Experience</a>. 
-
-Why does meta4 exist?
----------------------
-
-We wanted a quick way to sketch user interfaces. We wanted our clients to be able to experiment with UI ideas whilst we worked on deeper problems. 
-
-Our goal was to assist development teams to expose ideas to stakeholders quickly, by providing a rapid prototyping framework that did not require any/much custom coding.
 
 Our hypothesis was that JSON was expressive enough to represent quite complex applications as a wireframe - but it would need a little help to become interactive.
 
