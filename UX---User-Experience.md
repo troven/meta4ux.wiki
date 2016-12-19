@@ -1,15 +1,17 @@
-In meta4, a UX is actually a JSON definition of an application - encapsulating the views, models, templates and scripts.
+UX defines the views, models, templates and scripts that the end-user may interact with.
 
-The UX JSON definitions is typically served to the browser client from the meta4node back-end. 
+The UX definitions is typically served to the browser client as a JSON packaged bundle. 
 
-On your disk, an application is just a bunch of .json, .js and .html files that get packaged up together.
+On your disk, an application is just a bunch of .json, .yaml, .js and .html files that get packaged up together.
+
+Throughout meta4, you may substitute JSON for YAML and vice-versa.
 
 Defining a User Experience
 --------------------------
 
-In meta4, JSON is king. To define a working application, we need nothing more than a few JSON files.
+In meta4, JSON/YAML is king. To define a working application, we need nothing more than a few JSON/YAML files.
 
-It is definitely possible to build a useful CRUD-based business application with nothing more than a handful of JSON files. 
+It is definitely possible to build a useful CRUD-based business application with nothing more than a handful of JSON/YAML files. 
 
 Throw in a few custom scripts, call out to a few micro-services - and you have a richly functional application with very little code.
 
