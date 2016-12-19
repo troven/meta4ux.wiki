@@ -52,7 +52,7 @@ Related Packages
 
 **meta4apis** is the NodeJS engine that powers a light-weight web-based API server.
 
-To get started, download <a href="https://github.com/troven/meta4beta">meta4beta</a> and follow the simple instructions.
+To get started, download <a href="https://github.com/troven/meta4mvp">meta4mvp</a> and follow the simple instructions.
 
 Dependencies & Libraries
 ------------------------
