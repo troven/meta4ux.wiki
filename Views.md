@@ -10,6 +10,12 @@ Like everything in meta4, a view is described using nested JSON objects:
       "template": "Hello World"
     }
 
+or in YAML:
+
+    id: "views:my_view"
+    widget: Template
+    template: "Hello World"
+
 The above snippet creates a unique view "views:my_view" that will be rendered using the
 "Template" widget. The widget simply renders the text "Hello World".
 
