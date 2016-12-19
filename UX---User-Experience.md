@@ -23,7 +23,7 @@ meta4 widgets act upon these view definitions to create a responsive, interactiv
 When the meta4 begins, the <a href="Home-View">Home View</a> is rendered first. It's the responsibility of the Home View to take care of the user.
 
 
-<a href="Models">Models & Collections</a>
+<a href="Models-&-Collections">Models & Collections</a>
 --------------------
 
 Models are usually gathered into Collections. They represent the entities, or data records of your problem domain. Models may be used without any formal schema.
@@ -57,4 +57,3 @@ To improve performance, view definitions, templates and scripts are pre-compiled
 Next, any data models that need to be "prefetch"ed are downloaded. Now, the application is ready for use. Typically, all of this takes place within a few seconds. 
 
 Finally, the 'home' view is rendered. This initial view is the entry point for your user experience.
-
