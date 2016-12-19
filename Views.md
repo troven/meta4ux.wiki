@@ -49,11 +49,24 @@ In this example, we'll use the "ActionList" widget. It repeats the "child.templa
             "template": "{{label}}"
         },
         "collection": [
-            { "id": "item1", "label": "Item 1",
-            { "id": "item2", "label": "Item 2"
+            { "id": "item1", "label": "Item 1" },
+            { "id": "item2", "label": "Item 2" }
         ]
      }
 
+or in YAML
+
+  id: "views:my_list"
+  widget: ActionList
+  child: 
+    template: "{{label}}"
+  collection: 
+  - 
+     id: item1
+     label: "Item 1"
+   - 
+     id: item2
+     label: "Item 2"
 
 Nested Views
 ------------
