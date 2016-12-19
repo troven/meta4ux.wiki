@@ -45,11 +45,12 @@ As a bonus, we wanted to be able to store our JSON (and therefore our applicatio
 
 Related Packages
 ----------------
+
+**meta4mvp** combines the client & server with examples & demonstrations.
+
 **meta4ux** is the client-side engine that renders the app's User Experience.
 
-**meta4node** is the NodeJS engine that powers a light-weight web-based API server.
-
-**meta4beta** combines the client & server with examples & demonstrations.
+**meta4apis** is the NodeJS engine that powers a light-weight web-based API server.
 
 To get started, download <a href="https://github.com/troven/meta4beta">meta4beta</a> and follow the simple instructions.
 
